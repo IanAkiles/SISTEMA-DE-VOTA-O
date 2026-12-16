@@ -15,9 +15,10 @@ No modo Supabase, a senha é a do usuário autorizado em Authentication; `data/a
 Requisito da aplicação: **Python 3.12 ou superior**, com SQLite (biblioteca padrão). Não há pacotes Python/npm para instalar nem etapa de build.
 
 ```bash
-cd /workspace/SISTEMA-DE-VOTA-O
+git clone https://github.com/IanAkiles/SISTEMA-DE-VOTA-O.git
+cd SISTEMA-DE-VOTA-O
 python3 server.py --init
-python3 server.py --host 0.0.0.0 --port 8000
+python3 server.py --host 127.0.0.1 --port 8000
 ```
 
 A página de votação fica em `/`; o painel de métricas fica em `/metricas`, no mesmo servidor. A primeira execução cria a pasta local `data/`. A inicialização é idempotente: não apaga votos nem troca a senha existente. Use Ctrl+C para parar o processo executado no terminal.
